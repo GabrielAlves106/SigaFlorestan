@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Configurações - Aluno</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  </head>
+  <body class="bg-dark text-light">
+    <div class="container-fluid">
+      <div class="row flex-nowrap">
+        
+        <!-- Menu lateral -->
+        <div class="col-auto col-md-3 col-xl-2 px-sm-2 px-0 bg-dark border-end">
+          <div class="d-flex flex-column align-items-center align-items-sm-start px-3 pt-2 text-white min-vh-100">
+            <ul class="nav nav-pills flex-column mb-sm-auto mb-0 align-items-center align-items-sm-start w-100" id="menu">
+              <li class="nav-item w-100">
+                <a href="indexAluno.html" class="nav-link text-white">
+                  <i class="fs-5 bi-house"></i> <span class="ms-2 d-none d-sm-inline">Início</span>
+                </a>
+              </li>
+              <li class="w-100">
+                <a href="#submenu1" data-bs-toggle="collapse" class="nav-link text-white">
+                  <i class="fs-5 bi-speedometer2"></i> <span class="ms-2 d-none d-sm-inline">Gerenciamento</span>
+                </a>
+                <ul class="collapse show nav flex-column ms-3" id="submenu1" data-bs-parent="#menu">
+                  <li><a href="notasAluno.html" class="nav-link text-white">Notas</a></li>
+                  <li><a href="faltasAluno.html" class="nav-link text-white">Faltas</a></li>
+                </ul>
+              </li>
+              <li class="w-100">
+                <a href="historico.html" class="nav-link text-white">
+                  <i class="fs-5 bi-table"></i> <span class="ms-2 d-none d-sm-inline">Histórico</span>
+                </a>
+              </li>
+              <li class="w-100">
+                <a href="configAluno.html" class="nav-link active bg-primary text-white">
+                  <i class="fs-5 bi-gear"></i> <span class="ms-2 d-none d-sm-inline">Configurações</span>
+                </a>
+              </li>
+            </ul>
+            <hr class="w-100">
+            <!-- Dropdown user -->
+            <div class="dropdown pb-4">
+              <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" id="dropdownUser1" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="gabriel.jfif" alt="foto perfil" width="32" height="32" class="rounded-circle me-2">
+                <span class="d-none d-sm-inline">Gabriel</span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark shadow">
+                <li><a class="dropdown-item" href="configAluno.html">Configurações</a></li>
+                <li><a class="dropdown-item" href="perfilAluno.html">Perfil</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Sair</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Conteúdo principal -->
+        <div class="col py-4">
+          <div class="container">
+            <h2 class="mb-4"><i class="bi bi-gear-fill me-2"></i>Configurações</h2>
+
+            <!-- Dados pessoais -->
+            <div class="card bg-secondary shadow-sm mb-4">
+              <div class="card-header fw-bold"><i class="bi bi-person-lines-fill me-2"></i>Dados Pessoais</div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label class="form-label">Nome</label>
+                    <input type="text" class="form-control bg-dark text-light border-0" value="Gabriel Rodrigues Alves">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control bg-dark text-light border-0" value="gabriel.alves106@fatec.sp.gov.br">
+                  </div>
+                  <button type="submit" class="btn btn-primary">Salvar alterações</button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Segurança -->
+            <div class="card bg-secondary shadow-sm mb-4">
+              <div class="card-header fw-bold"><i class="bi bi-shield-lock-fill me-2"></i>Segurança</div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label class="form-label">Senha atual</label>
+                    <input type="password" class="form-control bg-dark text-light border-0">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Nova senha</label>
+                    <input type="password" class="form-control bg-dark text-light border-0">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Confirmar nova senha</label>
+                    <input type="password" class="form-control bg-dark text-light border-0">
+                  </div>
+                  <button type="submit" class="btn btn-warning">Alterar senha</button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Preferências -->
+            <div class="card bg-secondary shadow-sm">
+              <div class="card-header fw-bold"><i class="bi bi-sliders me-2"></i>Preferências</div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label class="form-label">Tema</label>
+                    <select class="form-select bg-dark text-light border-0">
+                      <option selected>Escuro</option>
+                      <option>Claro</option>
+                      <option>Sistema</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="btn btn-success">Salvar preferências</button>
+                </form>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
